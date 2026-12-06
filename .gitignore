@@ -8,3 +8,18 @@ bin/
 
 # macOS
 .DS_Store
+
+# Xcode / SwiftPM user data (contains the local user name)
+xcuserdata/
+.swiftpm/
+*.xcuserstate
+
+# Keys, certificates and secrets — never commit
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
