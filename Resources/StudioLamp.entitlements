@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- 本体はサンドボックス化しない（アクセシビリティ・入力監視・SMC 読み取りを使うため）。
+	     付けるのはウィジェットとデータを共有する App Group（Team ID 前置き＝macOS 方式）だけ。 -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>__TEAM_ID__.local.studiolamp</string>
+	</array>
+</dict>
+</plist>

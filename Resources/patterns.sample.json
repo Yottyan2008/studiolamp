@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "patterns": {
+    "waiting_permission": {
+      "mode": "pulse",
+      "periodSec": 1.0,
+      "curve": "sine",
+      "minLevel": 0.0
+    },
+    "waiting_input": {
+      "mode": "pulse",
+      "periodSec": 2.4,
+      "curve": "sine",
+      "minLevel": 0.0
+    },
+    "error": {
+      "mode": "blink",
+      "count": 3,
+      "onSec": 0.15,
+      "offSec": 0.15,
+      "pauseSec": 0.8,
+      "repeat": true
+    },
+    "finished": {
+      "mode": "blink",
+      "count": 2,
+      "onSec": 0.15,
+      "offSec": 0.05,
+      "pauseSec": 0.0,
+      "repeat": false
+    },
+    "idle": {
+      "mode": "pulse",
+      "periodSec": 5.0,
+      "curve": "asym",
+      "minLevel": 0.0,
+      "attackRatio": 0.2
+    },
+    "base": {
+      "mode": "steady"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Build artifacts
+.build/
+StudioLamp.app/
+bin/
+
+# Agent work logs
+*.log
+
+# macOS
+.DS_Store

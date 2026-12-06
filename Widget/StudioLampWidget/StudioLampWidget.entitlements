@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- ウィジェット拡張は App Sandbox が必須（本体 StudioLamp.app はサンドボックス化しない）。 -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<!-- 本体が書く widget.json を読むための App Group（本体の entitlements と同じ値）。 -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>__TEAM_ID__.local.studiolamp</string>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,173 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5A1D00000000000000000101 /* StudioLampWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1D00000000000000000201 /* StudioLampWidget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5A1D00000000000000000201 /* StudioLampWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioLampWidget.swift; sourceTree = "<group>"; };
+		5A1D00000000000000000202 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5A1D00000000000000000203 /* StudioLampWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StudioLampWidget.entitlements; sourceTree = "<group>"; };
+		5A1D00000000000000000204 /* StudioLampWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StudioLampWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5A1D00000000000000000301 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5A1D00000000000000000401 = {
+			isa = PBXGroup;
+			children = (
+				5A1D00000000000000000402 /* StudioLampWidget */,
+				5A1D00000000000000000403 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5A1D00000000000000000402 /* StudioLampWidget */ = {
+			isa = PBXGroup;
+			children = (
+				5A1D00000000000000000201 /* StudioLampWidget.swift */,
+				5A1D00000000000000000202 /* Info.plist */,
+				5A1D00000000000000000203 /* StudioLampWidget.entitlements */,
+			);
+			path = StudioLampWidget;
+			sourceTree = "<group>";
+		};
+		5A1D00000000000000000403 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5A1D00000000000000000204 /* StudioLampWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5A1D00000000000000000501 /* StudioLampWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A1D00000000000000000702 /* Build configuration list for PBXNativeTarget "StudioLampWidget" */;
+			buildPhases = (
+				5A1D00000000000000000601 /* Sources */,
+				5A1D00000000000000000301 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StudioLampWidget;
+			productName = StudioLampWidget;
+			productReference = 5A1D00000000000000000204 /* StudioLampWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5A1D00000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = 5A1D00000000000000000701 /* Build configuration list for PBXProject "StudioLampWidget" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ja,
+				Base,
+			);
+			mainGroup = 5A1D00000000000000000401;
+			productRefGroup = 5A1D00000000000000000403 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5A1D00000000000000000501 /* StudioLampWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5A1D00000000000000000601 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A1D00000000000000000101 /* StudioLampWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5A1D00000000000000000801 /* Release (project) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		5A1D00000000000000000802 /* Release (target) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = StudioLampWidget/StudioLampWidget.entitlements;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StudioLampWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.studiolamp.app.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5A1D00000000000000000701 /* Build configuration list for PBXProject "StudioLampWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A1D00000000000000000801 /* Release (project) */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A1D00000000000000000702 /* Build configuration list for PBXNativeTarget "StudioLampWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A1D00000000000000000802 /* Release (target) */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5A1D00000000000000000001 /* Project object */;
+}
