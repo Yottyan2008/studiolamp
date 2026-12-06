@@ -24,12 +24,13 @@ touch-to-mouse conversion for an external touch monitor.
 - **Widget**: the list of waiting sessions and their remaining time (display only)
 - **Notifications from other tools**: a CLI (`lampctl`), a Unix socket, or a JSON file
 - **Temperatures**: CPU / GPU / SoC / SSD and fan speeds (read-only; no fan control)
-- **Touch monitor**: converts touches on an external touch monitor into mouse input (see supported hardware below)
+- **Touch monitor**: converts touches on an external touch monitor into mouse input (see tested hardware below)
 
 ## Requirements
 
-- Mac Studio (Mac16,9). The temperature sensor map was built from measurements on this model. On other models the LED and temperatures may not work
-- macOS 14 or later, Xcode (Swift 6)
+- Tested only on Mac Studio (Mac16,9 / M4 Max) with macOS 27. Other models and OS versions have not been tested
+- The temperature sensor map is based on measurements from this model
+- Building requires Xcode (Swift 6). The deployment target is macOS 14, but only macOS 27 has been tested
 - No external dependencies
 
 ## Setup
@@ -49,7 +50,7 @@ STUDIOLAMP_SIGNING_IDENTITY=<SHA-1> STUDIOLAMP_TEAM_ID=<Team ID> ./build.sh
 ```
 
 - **Run it from Terminal.app.** Signing triggers a keychain prompt; choose "Always Allow"
-- The widget is loaded only when signed with a Team ID (not with ad-hoc signing)
+- The widget was confirmed to load when signed with a Team ID (it did not load with ad-hoc signing)
 - If you keep signing with the same certificate, permissions such as Accessibility survive rebuilds
 
 ### 2. Install and launch
@@ -90,7 +91,8 @@ The hook prints nothing and always exits successfully, so it does not affect Cla
 
 ### 5. Touch monitor (optional)
 
-- **Only tested with mobile monitors using an ELAN touch panel (USB ID `0x04F3:0x8512`).** Other devices are not recognized
+- **Tested with only one mobile monitor model, which uses an ELAN touch panel (USB ID `0x04F3:0x8512`).** Other devices have not been tested
+- The current code looks only for this USB ID. To try another device, change the ID in `Sources/TouchBridgeCore/TouchBridgeEngine.swift`
 - Requires **Accessibility** (to send mouse input) and **Input Monitoring** (to read touches). The touch card in the dashboard opens the relevant settings
 - Uses one private macOS API call to hide the cursor while touching
 
